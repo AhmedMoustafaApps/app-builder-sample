@@ -1,0 +1,8 @@
+{
+  "template": "todo",
+  "name": "Sample Todo",
+  "color": "#2f855a",
+  "icon": "✅",
+  "welcome": "Built with App Builder",
+  "builtAt": "2026-12-02"
+}
