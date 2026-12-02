@@ -1,0 +1,265 @@
+{
+  "name": "تطبيق مقهى ريحانة",
+  "color": "#3b2a20",
+  "tabs": [
+    {
+      "label": "الرئيسية",
+      "screen": "home"
+    },
+    {
+      "label": "القائمة",
+      "screen": "menu"
+    },
+    {
+      "label": "السلة",
+      "screen": "cart"
+    },
+    {
+      "label": "حسابي",
+      "screen": "home"
+    }
+  ],
+  "screens": [
+    {
+      "id": "welcome",
+      "name": "شاشة الترحيب",
+      "tabs": false,
+      "elements": [
+        {
+          "type": "image",
+          "title": "صورة",
+          "subtitle": "",
+          "bg": "#e8dccb",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "text",
+          "title": "أهلاً بك في مقهى ريحانة",
+          "subtitle": "قهوة مختصة وحلويات طازجة",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "button",
+          "title": "ابدأ الطلب",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "screen",
+          "target": "home",
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "الرئيسية",
+      "tabs": true,
+      "elements": [
+        {
+          "type": "text",
+          "title": "ماذا تشربين اليوم؟",
+          "subtitle": "صباح الخير، سارة",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "search",
+          "title": "ابحث عن مشروبك المفضل",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "banner",
+          "title": "خصم ٢٠٪ على اللاتيه",
+          "subtitle": "طوال أيام الأسبوع حتى 11 صباحًا",
+          "bg": "#3b2a20",
+          "padding": 16,
+          "radius": 12,
+          "action": "screen",
+          "target": "product",
+          "items": []
+        },
+        {
+          "type": "chips",
+          "title": "تصنيفات",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": [
+            "الكل",
+            "ساخن",
+            "بارد",
+            "حلويات"
+          ]
+        },
+        {
+          "type": "grid",
+          "title": "شبكة منتجات",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": [
+            "كابتشينو|[السعر]",
+            "لاتيه بالفانيليا|[السعر]",
+            "كرواسون زبدة|[السعر]",
+            "آيس موكا|[السعر]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "name": "القائمة",
+      "tabs": true,
+      "elements": [
+        {
+          "type": "text",
+          "title": "القائمة",
+          "subtitle": "كل المشروبات والحلويات",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "list",
+          "title": "قائمة",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": [
+            "كابتشينو",
+            "لاتيه بالفانيليا",
+            "كرواسون زبدة",
+            "آيس موكا",
+            "تشيز كيك"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "تفاصيل المنتج",
+      "tabs": false,
+      "elements": [
+        {
+          "type": "image",
+          "title": "صورة",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "text",
+          "title": "لاتيه بالفانيليا",
+          "subtitle": "إسبريسو مع حليب مبخّر ونكهة الفانيليا",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "rating",
+          "title": "تقييم",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "button",
+          "title": "أضف إلى السلة",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "screen",
+          "target": "cart",
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "cart",
+      "name": "السلة والدفع",
+      "tabs": true,
+      "elements": [
+        {
+          "type": "text",
+          "title": "سلتك",
+          "subtitle": "راجع طلبك قبل الدفع",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        },
+        {
+          "type": "list",
+          "title": "قائمة",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": [
+            "لاتيه بالفانيليا × 1",
+            "كرواسون زبدة × 2"
+          ]
+        },
+        {
+          "type": "payment",
+          "title": "ادفع الآن",
+          "subtitle": "",
+          "bg": "",
+          "padding": 16,
+          "radius": 12,
+          "action": "none",
+          "target": "",
+          "items": []
+        }
+      ]
+    }
+  ]
+}
