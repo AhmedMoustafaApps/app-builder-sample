@@ -25,17 +25,17 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, re
-          n = json.load(open('assets/app.config.json'))['name']
+          n = json.load(open('assets/app.json', encoding='utf-8'))['name']
           n = re.sub(r'[<>&"\\]', '', n)
           p = 'android/app/src/main/AndroidManifest.xml'
-          s = open(p).read()
+          s = open(p, encoding='utf-8').read()
           s = re.sub(r'android:label="[^"]*"', lambda m: 'android:label="%s"' % n, s, count=1)
-          open(p, 'w').write(s)
+          open(p, 'w', encoding='utf-8').write(s)
           p = 'ios/Runner/Info.plist'
-          s = open(p).read()
+          s = open(p, encoding='utf-8').read()
           for k in ('CFBundleDisplayName', 'CFBundleName'):
               s = re.sub(r'(<key>%s</key>\s*<string>)[^<]*(</string>)' % k, lambda m: m.group(1) + n + m.group(2), s)
-          open(p, 'w').write(s)
+          open(p, 'w', encoding='utf-8').write(s)
           PY
       - run: flutter pub get
       - run: flutter build apk --release
